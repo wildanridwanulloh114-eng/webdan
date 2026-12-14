@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(
+        135deg,
+        #c5eaff,
+        #e8f7ff,
+        #a9dcf8
+    );
+}
+
+.login-container {
+    width: 340px;
+    padding: 40px 22px 20px;
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid #b8d1df;
+    border-radius: 22px;
+    box-shadow: 0 8px 25px rgba(60, 120, 160, 0.15);
+    position: relative;
+    text-align: center;
+}
+
+.logo {
+    width: 85px;
+    height: 85px;
+    background: #e5f5ff;
+    border: 5px solid #9bc9e8;
+    border-radius: 50%;
+    position: absolute;
+    top: -52px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 38px;
+    color: #3989c9;
+}
+
+.tabs {
+    display: flex;
+    border: 1px solid #b7c6d3;
+    border-radius: 30px;
+    overflow: hidden;
+    margin-bottom: 18px;
+}
+
+.tabs button {
+    width: 50%;
+    padding: 10px;
+    border: none;
+    background: transparent;
+    font-size: 16px;
+    font-weight: bold;
+    color: #17253b;
+    cursor: pointer;
+}
+
+.tabs button.active {
+    background: linear-gradient(135deg, #a9d7f5, #5c9fe0);
+    border-radius: 30px;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    background: #edf2f8;
+    border: 1px solid #c4d0db;
+    border-radius: 15px;
+    margin-bottom: 10px;
+    padding: 0 12px;
+    height: 39px;
+}
+
+.input-group span {
+    font-size: 19px;
+    color: #164b7c;
+    margin-right: 12px;
+}
+
+.input-group input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+    color: #263746;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 2px;
+    border: none;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #a8d5f4, #559de1);
+    color: #102c49;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background: linear-gradient(135deg, #70b9ed, #3787d3);
+    transform: translateY(-2px);
+}
+
+.divider {
+    margin: 12px 0;
+    color: #777;
+    font-size: 13px;
+}
+
+@media (max-width: 400px) {
+    .login-container {
+        width: 90%;
+    }
+}
